@@ -176,10 +176,6 @@ Our focus is on creating a user friendly app to organise photos by person instea
   </tbody>
 </table>
 
-## Known Bugs, improvements and changelog:
-[These are detailed in the release versions](https://github.com/revoconner/Facial-Recognition-Photo-Organiser/releases)
-
-----
 
 
 # User Guide
@@ -589,25 +585,3 @@ This app is provided free of cost, and no usage restriction for personal, non-co
 
 The app uses facial recognition technology. You are responsible for complying with applicable privacy laws and obtaining consent from individuals whose images are processed.
 
-
-## Performance Stats
-1. [10/7/2025, 5:46:28 AM] - [10/7/2025, 10:50:24 AM] - Scan complete: 104577 faces in 90491 photos
-2. Took almost 5 hours to scan 90,000 photos for 100,000 faces from a Seagate Exos HDD, running on AMD Threadripper 7960x
-3. [10/7/2025, 10:46:38 AM] - [10/7/2025, 10:50:24 AM] - Custering to person identification
-4. Took 4 minutes on Nvidia RTX 4090 for face clustering and identification
-
-## Getting Help
-
-If you encounter issues not covered in this guide:
-1. Check the log in Settings > View Log for error messages
-2. Save the log file for reference, and create an issue ticket on this project
-3. Make sure you are using the latest version of the app
-
-Remember: The app **never** modifies your original photos, so you can always start fresh if needed by deleting the app data folder and rescanning.
-
-## LLM generated code notice
-#### Some parts of the source code is LLM generated, here's a summary of it:
-- The JS implementation was done in most parts by Claude Sonnet 3.5 and Sonnet 4 models. Not surprised that there is a high priority DOM retention bug that came with it. Issue is marked and is being addressed.
-- Variable names in part have been changed to be more accurate to represent what they do, left to me they would look like a, b, c, c_final, cff, and makes it harder to maintain later.
-- Explanatory comments for defs, func and class have been converted to be nore readable and user source friendly in case someone forks it.
-- This README.md file has been originally written by Sonnet 4, but later revised by me.
